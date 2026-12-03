@@ -4,7 +4,7 @@
 
 **Turn one visual reference into a connected brand system with Lovart Agent.**
 
-[![Version: v0.2.0-alpha](https://img.shields.io/badge/version-v0.2.0--alpha-111111)](https://github.com/amirmushichge/lovart-brand-system-skill/releases/tag/v0.2.0-alpha)
+[![Version: v0.2.0-alpha](https://img.shields.io/badge/version-v0.2.0--alpha-111111)](https://github.com/amirmushichge/brand-system-skill/releases/tag/v0.2.0-alpha)
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-2b2b2b)](LICENSE)
 [![Optimized for Lovart](https://img.shields.io/badge/optimized%20for-Lovart-5b4cff)](https://amirmushich.link/design_agent)
 
@@ -15,6 +15,8 @@ An open-source, agent-guided creative-direction workflow for building an Anchor 
 [Open Lovart Agent](https://amirmushich.link/design_agent)
 
 ![Workflow from reference research to a connected brand system](assets/workflow.png)
+
+Built by [Amir Mushich](https://amirmushich.com/?ref=gh-brand-system-skill). More of his builds on [amirmushich.com](https://amirmushich.com/?ref=gh-brand-system-skill) and [X](https://x.com/AmirMushich).
 
 ## What the Skill does
 
